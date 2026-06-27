@@ -1,0 +1,95 @@
+:root {
+  /* Страница */
+  --color-page-bg: #1a1a2e;
+
+  /* Корпус телефона */
+  --color-phone-border: #2d2d44;
+  --color-phone-bg: #16213e;
+
+  /* Шапка и разделители */
+  --color-header-bg: #0f3460;
+  --color-divider: rgba(255, 255, 255, 0.08);
+
+  /* Пузыри */
+  --color-bubble-own: #6C63FF;
+  --color-bubble-own-text: #ffffff;
+  --color-bubble-peer: #2a2a3e;
+  --color-bubble-peer-text: #e0e0f0;
+
+  /* Поле ввода */
+  --color-inputbar-bg: #0f3460;
+  --color-input-bg: #1a1a2e;
+  --color-input-border: rgba(255, 255, 255, 0.12);
+
+  /* Акцент (кнопки, фокус) */
+  --color-accent: #6C63FF;
+
+  /* Текст */
+  --color-text-primary: #e0e0f0;
+  --color-text-muted: rgba(224, 224, 240, 0.45);
+
+  /* Контекстное меню */
+  --color-menu-bg: #2a2a3e;
+  --color-menu-hover: rgba(255, 255, 255, 0.07);
+
+  /* Скроллбар */
+  --color-scrollbar: rgba(255, 255, 255, 0.1);
+
+  /* Модалка */
+  --color-modal-bg: #1e1e32;
+}
+
+[data-theme="light"] {
+  /* Страница */
+  --color-page-bg: #f4f5f9;
+
+  /* Корпус телефона */
+  --color-phone-border: #e2e8f0;
+  --color-phone-bg: #ffffff;
+
+  /* Шапка и разделители */
+  --color-header-bg: #ffffff;
+  --color-divider: rgba(0, 0, 0, 0.08);
+
+  /* Пузыри */
+  --color-bubble-own: #6C63FF;
+  --color-bubble-own-text: #ffffff;
+  --color-bubble-peer: #e4e6eb;
+  --color-bubble-peer-text: #1c1e21;
+
+  /* Поле ввода */
+  --color-inputbar-bg: #ffffff;
+  --color-input-bg: #f0f2f5;
+  --color-input-border: rgba(0, 0, 0, 0.08);
+
+  /* Текст */
+  --color-text-primary: #1c1e21;
+  --color-text-muted: rgba(28, 30, 33, 0.55);
+
+  /* Контекстное меню */
+  --color-menu-bg: #ffffff;
+  --color-menu-hover: rgba(0, 0, 0, 0.05);
+
+  /* Скроллбар */
+  --color-scrollbar: rgba(0, 0, 0, 0.15);
+
+  /* Модалка */
+  --color-modal-bg: #ffffff;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background-color: var(--color-page-bg);
+  color: var(--color-text-primary);
+}
+
+/* Глобальные плавные переходы при смене тем */
+body, div, input, button, span, a, video, img {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, backdrop-filter 0.3s ease;
+}

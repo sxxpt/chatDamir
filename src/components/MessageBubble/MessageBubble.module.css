@@ -1,0 +1,196 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  max-width: 75%;
+  animation: slideInUp 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+.own {
+  align-self: flex-end;
+  align-items: flex-end;
+}
+.peer {
+  align-self: flex-start;
+  align-items: flex-start;
+}
+
+.bubble {
+  position: relative;
+  padding: 8px 12px;
+  border-radius: 18px;
+  cursor: pointer;
+  word-break: break-word;
+  line-height: 1.4;
+  font-size: 14px;
+  transition: opacity 0.15s;
+  user-select: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.bubble:active {
+  opacity: 0.8;
+}
+
+.bubbleOwn {
+  background: var(--color-bubble-own);
+  color: var(--color-bubble-own-text);
+  border-bottom-right-radius: 4px;
+}
+.bubblePeer {
+  background: var(--color-bubble-peer);
+  color: var(--color-bubble-peer-text);
+  border-bottom-left-radius: 4px;
+}
+
+.bubbleWithAttachment {
+  padding: 6px;
+  padding-bottom: 8px;
+}
+
+.bubbleAttachmentOnly {
+  padding: 4px;
+}
+
+.attachmentWrapper {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+}
+
+.imageAttachment,
+.videoAttachment {
+  max-width: 100%;
+  max-height: 240px;
+  object-fit: cover;
+  display: block;
+  border-radius: 12px;
+}
+
+.fileAttachment {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: background 0.15s;
+}
+.fileAttachment:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.fileIconInline {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.fileAttachmentName {
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 160px;
+}
+
+.text {
+  padding: 0 4px;
+}
+
+.meta {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  margin-top: 2px;
+  align-self: flex-end;
+}
+.time {
+  font-size: 10px;
+  color: var(--color-text-muted);
+}
+.edited {
+  font-size: 10px;
+  color: var(--color-text-muted);
+  font-style: italic;
+}
+
+.metaOverlay {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background: rgba(0, 0, 0, 0.55);
+  padding: 2px 6px;
+  border-radius: 8px;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  margin-top: 0;
+  align-self: auto;
+}
+
+.metaOverlay .time {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.metaOverlay .edited {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Контекстное меню */
+.menu {
+  display: flex;
+  gap: 4px;
+  margin-top: 4px;
+  background: var(--color-menu-bg);
+  border-radius: 8px;
+  padding: 4px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.12s ease;
+  z-index: 10;
+}
+.menu button {
+  background: none;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+  color: var(--color-text-primary);
+  white-space: nowrap;
+}
+.menu button:hover {
+  background: var(--color-menu-hover);
+}
+
+.menuOwn {
+  flex-direction: row-reverse;
+}
+.menuPeer {
+  flex-direction: row;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
